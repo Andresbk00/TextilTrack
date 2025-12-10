@@ -7,7 +7,7 @@ import os
 
 BASE_DIR = Path(__file__).resolve().parent.parent
 
-SECRET_KEY = os.enviroment.get('SECRET KEY', default='q89dq398duyq398w')
+SECRET_KEY = os.environ.get('SECRET KEY', default='q89dq398duyq398w')
                                
 DEBUG = 'RENDER' not in os.environ
 
